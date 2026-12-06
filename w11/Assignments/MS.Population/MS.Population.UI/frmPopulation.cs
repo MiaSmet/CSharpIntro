@@ -1,3 +1,5 @@
+using System.ComponentModel.Design.Serialization;
+
 namespace MS.Population.UI
 {
     public partial class frmPopulation : Form
@@ -17,7 +19,7 @@ namespace MS.Population.UI
                 MessageBox.Show("Please enter a city name.");
                 txtCity.Focus();
             }
-            if (txtState.Text == "")
+            else if (txtState.Text == "")
             {
                 MessageBox.Show("Please enter a state abbreviation.");
                 txtState.Focus();
@@ -29,10 +31,30 @@ namespace MS.Population.UI
             if (beginCheck && endCheck)
             {
                 //calculates increase/decrease
+                double change = end-begin;
+                change /= int.Abs(begin);
+                change *= 100;
+                if (change < 0)
+                {
+                    change = double.Abs(change);
+                    lblDecrease.Text = change.ToString("n2") + "%";
+                    MessageBox.Show("Decrease in population for " + txtCity.Text + ", " + txtState.Text);
+                }
+                else if (change > 0)
+                {
+                    lblIncrease.Text = change.ToString("n2") + "%";
+                    MessageBox.Show("Increase in population for " + txtCity.Text + ", " + txtState.Text);
+                }
+                else
+                {
+                    MessageBox.Show("No change in population for " + txtCity.Text + ", " + txtState.Text);
+                }
+                txtBeginPop.Focus();
             }
             else
             {
-                MessageBox.Show("Please enter a positive value.");
+                //error handling
+                MessageBox.Show("Please enter a positive whole value.");
                 if(beginCheck == false)
                 {
                     txtBeginPop.Focus();

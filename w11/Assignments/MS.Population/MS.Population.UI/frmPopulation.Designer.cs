@@ -49,9 +49,9 @@
             // 
             lblCTitle.AutoSize = true;
             lblCTitle.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblCTitle.Location = new Point(51, 46);
+            lblCTitle.Location = new Point(58, 61);
             lblCTitle.Name = "lblCTitle";
-            lblCTitle.Size = new Size(37, 21);
+            lblCTitle.Size = new Size(46, 28);
             lblCTitle.TabIndex = 0;
             lblCTitle.Text = "City";
             // 
@@ -59,17 +59,18 @@
             // 
             lblSTitle.AutoSize = true;
             lblSTitle.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblSTitle.Location = new Point(410, 51);
+            lblSTitle.Location = new Point(469, 68);
             lblSTitle.Name = "lblSTitle";
-            lblSTitle.Size = new Size(44, 21);
+            lblSTitle.Size = new Size(56, 28);
             lblSTitle.TabIndex = 1;
             lblSTitle.Text = "State";
             // 
             // btnCalc
             // 
-            btnCalc.Location = new Point(51, 391);
+            btnCalc.Location = new Point(58, 521);
+            btnCalc.Margin = new Padding(3, 4, 3, 4);
             btnCalc.Name = "btnCalc";
-            btnCalc.Size = new Size(178, 47);
+            btnCalc.Size = new Size(203, 63);
             btnCalc.TabIndex = 4;
             btnCalc.Text = "Calculate";
             btnCalc.UseVisualStyleBackColor = true;
@@ -77,19 +78,21 @@
             // 
             // btnClear
             // 
-            btnClear.Location = new Point(276, 391);
+            btnClear.Location = new Point(315, 521);
+            btnClear.Margin = new Padding(3, 4, 3, 4);
             btnClear.Name = "btnClear";
-            btnClear.Size = new Size(178, 47);
+            btnClear.Size = new Size(203, 63);
             btnClear.TabIndex = 5;
-            btnClear.Text = "Clear";
+            btnClear.Text = "&Clear";
             btnClear.UseVisualStyleBackColor = true;
             btnClear.Click += btnClear_Click;
             // 
             // btnExit
             // 
-            btnExit.Location = new Point(494, 391);
+            btnExit.Location = new Point(565, 521);
+            btnExit.Margin = new Padding(3, 4, 3, 4);
             btnExit.Name = "btnExit";
-            btnExit.Size = new Size(178, 47);
+            btnExit.Size = new Size(203, 63);
             btnExit.TabIndex = 6;
             btnExit.Text = "Exit";
             btnExit.UseVisualStyleBackColor = true;
@@ -97,9 +100,10 @@
             // 
             // txtCity
             // 
-            txtCity.Location = new Point(51, 70);
+            txtCity.Location = new Point(58, 93);
+            txtCity.Margin = new Padding(3, 4, 3, 4);
             txtCity.Name = "txtCity";
-            txtCity.Size = new Size(192, 23);
+            txtCity.Size = new Size(219, 27);
             txtCity.TabIndex = 8;
             txtCity.TextChanged += txtCity_TextChanged;
             // 
@@ -107,28 +111,31 @@
             // 
             txtState.BackColor = SystemColors.Window;
             txtState.CharacterCasing = CharacterCasing.Upper;
-            txtState.Location = new Point(410, 75);
+            txtState.Location = new Point(469, 100);
+            txtState.Margin = new Padding(3, 4, 3, 4);
             txtState.MaxLength = 2;
             txtState.Name = "txtState";
-            txtState.Size = new Size(83, 23);
+            txtState.Size = new Size(94, 27);
             txtState.TabIndex = 9;
             txtState.TextChanged += txtState_TextChanged;
             // 
             // txtBeginPop
             // 
-            txtBeginPop.Location = new Point(51, 170);
+            txtBeginPop.Location = new Point(58, 227);
+            txtBeginPop.Margin = new Padding(3, 4, 3, 4);
             txtBeginPop.Name = "txtBeginPop";
             txtBeginPop.RightToLeft = RightToLeft.Yes;
-            txtBeginPop.Size = new Size(192, 23);
+            txtBeginPop.Size = new Size(219, 27);
             txtBeginPop.TabIndex = 10;
             txtBeginPop.TextChanged += txtBeginPop_TextChanged;
             // 
             // txtEndPop
             // 
-            txtEndPop.Location = new Point(51, 264);
+            txtEndPop.Location = new Point(58, 352);
+            txtEndPop.Margin = new Padding(3, 4, 3, 4);
             txtEndPop.Name = "txtEndPop";
             txtEndPop.RightToLeft = RightToLeft.Yes;
-            txtEndPop.Size = new Size(192, 23);
+            txtEndPop.Size = new Size(219, 27);
             txtEndPop.TabIndex = 11;
             txtEndPop.TextChanged += txtEndPop_TextChanged;
             // 
@@ -138,9 +145,11 @@
             gbxPercent.Controls.Add(lblPerDec);
             gbxPercent.Controls.Add(lblIncrease);
             gbxPercent.Controls.Add(lblPerInc);
-            gbxPercent.Location = new Point(410, 170);
+            gbxPercent.Location = new Point(469, 227);
+            gbxPercent.Margin = new Padding(3, 4, 3, 4);
             gbxPercent.Name = "gbxPercent";
-            gbxPercent.Size = new Size(200, 164);
+            gbxPercent.Padding = new Padding(3, 4, 3, 4);
+            gbxPercent.Size = new Size(229, 219);
             gbxPercent.TabIndex = 12;
             gbxPercent.TabStop = false;
             gbxPercent.Text = "Percent Change";
@@ -148,44 +157,44 @@
             // lblDecrease
             // 
             lblDecrease.BorderStyle = BorderStyle.Fixed3D;
-            lblDecrease.Location = new Point(18, 115);
+            lblDecrease.Location = new Point(21, 153);
             lblDecrease.Name = "lblDecrease";
-            lblDecrease.Size = new Size(133, 23);
+            lblDecrease.Size = new Size(152, 31);
             lblDecrease.TabIndex = 3;
             lblDecrease.TextAlign = ContentAlignment.MiddleRight;
             // 
             // lblPerDec
             // 
             lblPerDec.AutoSize = true;
-            lblPerDec.Location = new Point(16, 94);
+            lblPerDec.Location = new Point(18, 125);
             lblPerDec.Name = "lblPerDec";
-            lblPerDec.Size = new Size(97, 15);
+            lblPerDec.Size = new Size(122, 20);
             lblPerDec.TabIndex = 2;
             lblPerDec.Text = "Percent Decrease";
             // 
             // lblIncrease
             // 
             lblIncrease.BorderStyle = BorderStyle.Fixed3D;
-            lblIncrease.Location = new Point(16, 45);
+            lblIncrease.Location = new Point(18, 60);
             lblIncrease.Name = "lblIncrease";
-            lblIncrease.Size = new Size(133, 23);
+            lblIncrease.Size = new Size(152, 31);
             lblIncrease.TabIndex = 1;
             lblIncrease.TextAlign = ContentAlignment.MiddleRight;
             // 
             // lblPerInc
             // 
             lblPerInc.AutoSize = true;
-            lblPerInc.Location = new Point(14, 24);
+            lblPerInc.Location = new Point(16, 32);
             lblPerInc.Name = "lblPerInc";
-            lblPerInc.Size = new Size(93, 15);
+            lblPerInc.Size = new Size(115, 20);
             lblPerInc.TabIndex = 0;
             lblPerInc.Text = "Percent Increase";
             // 
             // frmPopulation
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(914, 600);
             Controls.Add(gbxPercent);
             Controls.Add(txtEndPop);
             Controls.Add(txtBeginPop);
@@ -196,6 +205,7 @@
             Controls.Add(btnCalc);
             Controls.Add(lblSTitle);
             Controls.Add(lblCTitle);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmPopulation";
             Text = "Compare Population";
             gbxPercent.ResumeLayout(false);
