@@ -88,8 +88,8 @@ namespace TeamStoreOrder
             }
             /*
              * Ticket #101
-             * Line
-             * Caused by a not in the if
+             * Line 97
+             * Caused by a not in the if statement
              * if (!int.TryParse(txtQuantity.Text, out quantity) && quantity <= 0)
              * Tested by putting a positive number, negative number, and 0 in the quantity
             */
